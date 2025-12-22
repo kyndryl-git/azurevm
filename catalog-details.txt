@@ -1,0 +1,4 @@
+Region=CA Central
+VM Series=Eadsv5 Series DedicatedHost
+Product Name=Eadsv5 Type1
+Product ID=DZH318Z092R5
